@@ -1,0 +1,5 @@
+Como ciudadano, quiero registrar una incidencia con su descripción y evidencia para dejar constancia del caso y solicitar seguimiento.
+Como coordinador, quiero recibir una alerta en Telegram cuando se registre un nuevo reporte para revisarlo y darle respuesta oportunamente.
+Como miembro del equipo de veeduría, quiero consultar los reportes registrados para hacer seguimiento al estado de cada caso.
+Como administrador, quiero actualizar el estado de las solicitudes para mantener informada a la comunidad sobre los avances.
+Como ciudadano, quiero consultar el estado de mi reporte para conocer el progreso de la gestión realizada.

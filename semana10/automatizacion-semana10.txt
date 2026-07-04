@@ -1,0 +1,6 @@
+¿Qué evento activa el flujo?
+Cuando un ciudadano registra un nuevo reporte en la plataforma.
+¿Qué mensaje se enviaría a Telegram?
+"Nuevo reporte recibido. Ingrese al sistema para revisarlo y realizar el seguimiento correspondiente."
+¿Qué información no debería enviarse por seguridad?
+No se deben enviar nombres completos, números de identificación, direcciones, teléfonos, correos electrónicos, contraseñas ni ningún otro dato personal o sensible.
